@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(./deepLearning/Scripts/python -c \"import kagglehub; print\\('kagglehub ok'\\)\")",
+      "Bash(./deepLearning/Scripts/pip install *)",
+      "Bash(./deepLearning/Scripts/python -c ' *)"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Virtual environment
+deepLearning/
+
+# Data — too large for git
+data/photos/
+data/labels/
+data/lars_images/
+data/lars_annotations/
+data/paired_data/
+data/*.zip
+
+# Model weights — too large for git
+checkpoints/*.pt
+
+# Generated outputs
+outputs/
+results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
